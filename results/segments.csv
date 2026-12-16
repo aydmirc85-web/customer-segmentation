@@ -1,0 +1,5 @@
+Segment,Customers,Recency,Frequency,Monetary,Revenue,Customer_%,Revenue_%
+Champions,713,8.0,10.0,3722.8,5766757.1,16.4,64.9
+At Risk,1166,57.0,4.0,1345.2,2100873.0,26.9,23.6
+Lost / Inactive,1622,174.5,1.0,296.1,553099.8,37.4,6.2
+Recent / Promising,837,17.0,2.0,480.3,466479.0,19.3,5.2
